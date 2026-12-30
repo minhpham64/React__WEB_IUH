@@ -1,0 +1,21 @@
+#header {
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+.nav-link {
+  font-weight: bold;
+  color: rgb(49, 64, 78);
+}
+.nav-link:hover {
+  color: rgb(51, 124, 192);
+}
+.btn-primary {
+  background-color: rgb(21, 102, 179);
+  border-color: rgb(21, 102, 179);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: rgb(9, 46, 80);
+  border-color: rgb(9, 46, 80);
+  color: #ffffff;
+}
